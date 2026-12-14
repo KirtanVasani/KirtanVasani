@@ -4,7 +4,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kirtanvasani"><img src="https://www.gitskins.com/api/section/hero?username=kirtanvasani&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F111449581%3Fu%3Ddac67fbdb13702338b783410bdeade3526181e97%26v%3D4" alt="kirtanvasani hero visual" /></a>
 </p>
 
-**Kirtan Vasani** · Backend or systems engineer
+**Kirtan Vasani** · iOS Developer
 
 ## Activity
 
@@ -24,7 +24,7 @@ Shipped apps with 100k+ downloads, built an iOS SDK, and a macOS agent using XPC
 
 ## Stack
 
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white) `Jupyter Notebook` ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white) 
 
 ## Signals
 
